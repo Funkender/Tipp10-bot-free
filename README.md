@@ -1,2 +1,2 @@
-# why new page
-now is a test phase of the full version the perfekt version is coming very soon
+# Finally full release
+we will still add some stuff but the most ist done
