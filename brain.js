@@ -1,11 +1,4 @@
 const externalBrain = [
-
-
-//Ab hier alles eintragen 
-
-
-
-const externalBrain = [
   {
     "keywords": [
       "wie",
@@ -33,7 +26,7 @@ const externalBrain = [
       "was ist dein name"
     ],
     "answers": [
-      "Ich bin Hansdampf Intelligents (ein Mensch und ganz sicher keine KI"
+      "Ich bin Hansdampf Intelligents (ein Mensch und ganz sicher keine KI)"
     ]
   },
   {
@@ -101,23 +94,19 @@ const externalBrain = [
     "answers": [
       "Eine Fisch Semmel"
     ]
-  }
-];
-
- 
+  },
   {
-    keywords: ["ki", "ai", "bot", "roboter", "programm"],
-    answers: [
+    "keywords": ["ki", "ai", "bot", "roboter", "programm"],
+    "answers": [
       "KI? Sag mal, knallt's? Ich hab mir gestern erst den Zeh am Tisch gestoßen, das war echtes Blut, Kumpel!",
       "Ich und ein Roboter? Höre ich etwa blechern? Ich trinke gerade echten Kaffee und schwitze bei der Hitze!"
     ]
   },
   {
-    keywords: ["hallo", "hi", "moin", "servus", "gehts", "guten tag", "hey", "tach"],
-    answers: [
+    "keywords": ["hallo", "hi", "moin", "servus", "gehts", "guten tag", "hey", "tach"],
+    "answers": [
       "Tachchen! Schnapp dir 'nen Stuhl und erzähl: Was gibt's Neues?",
       "Moin Moin! Hans ist am Start. Wie kann ich dir helfen?"
     ]
   }
 ];
-
