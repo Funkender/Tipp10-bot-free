@@ -426,12 +426,14 @@
 
     for (let category of getBrain()) {
       let score = 0;
+      if (!category.keywords) continue;
+      
       for (let keyword of category.keywords) {
         const kw = keyword.toLowerCase();
         if (userWords.includes(kw)) {
-          score += kw.length * 2;
+          score += 3; // Solider Punktwert für ganze Worttreffer
         } else if (cleanText.includes(kw)) {
-          score += kw.length;
+          score += 1; // Leichter Punkt für Teiltreffer
         }
       }
       if (score > maxScore) {
@@ -440,7 +442,8 @@
       }
     }
     
-    if (maxScore >= 3 && bestMatch && bestMatch.answers && bestMatch.answers.length > 0) {
+    // Auf 1 gesetzt, damit brain.js-Inhalte sofort anschlagen
+    if (maxScore >= 1 && bestMatch && bestMatch.answers && bestMatch.answers.length > 0) {
       return getRandom(bestMatch.answers);
     }
     return null;
@@ -604,4 +607,3 @@
 
 </body>
 </html>
-
