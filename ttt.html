@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hans Dampf — Tic-Tac-Toe</title>
+  <link rel="icon" href="public/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/css/site.css"><link rel="stylesheet" href="src/css/arcade.css">
+  <script src="src/js/site-ui.js" defer></script><script src="src/js/games/core.js" defer></script><script src="src/js/games/ttt.js" defer></script>
+</head>
+<body class="obs-page">
+  <div class="obs-shell"><header class="shell-bar"><a class="shell-brand" href="games.html"><span class="shell-mark">H</span> Arcade</a><nav class="shell-nav"><a href="index.html">Start</a><a href="games.html" aria-current="page">Arcade</a><a href="hansdampf.html">Chatbot</a></nav><div class="shell-actions"><span class="shell-wallet">COINS <strong id="coin-count">0</strong></span></div></header>
+  <main class="obs-main"><p class="obs-kicker">02 / tactical board</p><h1 class="obs-title">Tic-Tac-<em>Toe.</em></h1><p class="obs-lead">Du spielst X. Auf Schwer sucht Hans Dampf den besten Zug statt eines Zufallstreffers.</p>
+    <section class="obs-layout"><div class="obs-panel"><div class="control-row"><span class="control-label">KI-Stufe</span><button class="choice-btn" data-difficulty="easy">Locker</button><button class="choice-btn" data-difficulty="medium">Standard</button><button class="choice-btn" data-difficulty="hard">Pro</button></div><div class="status-line" data-status role="status"></div><div class="ttt-board" data-ttt-board aria-label="Tic-Tac-Toe Spielfeld"></div><div class="game-actions"><button class="obs-btn primary" data-reset>Neue Runde</button><a class="obs-btn" href="games.html">Zur Arcade</a></div></div><aside class="obs-panel"><p class="obs-kicker">ki-notiz</p><h2>So spielt der Bot</h2><p>Locker wählt zufällig. Standard kennt Gewinne, Blocks und Minimax mit gelegentlichen Fehlern. Pro rechnet den kompletten kleinen Spielbaum aus.</p><div class="side-list"><div class="side-item"><strong>Belohnung</strong><span>Sieg bringt Coins, eine Niederlage kostet einen kleinen Einsatz.</span></div><div class="side-item"><strong>Steuerung</strong><span>Tippe oder klicke ein freies Feld. Die Seite ist für Touch optimiert.</span></div></div></aside></section>
+  </main></div>
+</body>
+</html>

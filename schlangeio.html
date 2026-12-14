@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hans Dampf — Schlange.io</title>
+  <link rel="icon" href="public/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/css/site.css"><link rel="stylesheet" href="src/css/arcade.css">
+  <script src="src/js/site-ui.js" defer></script><script src="src/js/games/core.js" defer></script><script src="src/js/games/snake.js" defer></script>
+</head>
+<body class="obs-page">
+  <div class="obs-shell"><header class="shell-bar"><a class="shell-brand" href="games.html"><span class="shell-mark">H</span> Arcade</a><nav class="shell-nav"><a href="index.html">Start</a><a href="games.html" aria-current="page">Arcade</a><a href="hansdampf.html">Chatbot</a></nav><div class="shell-actions"><span class="shell-wallet">COINS <strong id="coin-count">0</strong></span></div></header>
+  <main class="obs-main"><p class="obs-kicker">01 / live arena</p><h1 class="obs-title">Schlange.<em>io</em></h1><p class="obs-lead">Keine Kästchen, kein Raster: lenke deine Schlange frei durch eine lebendige Arena, sammle Energie und kreise die Bots ein.</p>
+    <section class="obs-layout"><div class="obs-panel"><div class="control-row"><span class="control-label">Arena-Modus</span><button class="choice-btn" data-difficulty="easy">Ruhig</button><button class="choice-btn" data-difficulty="medium">Standard</button><button class="choice-btn" data-difficulty="hard">Turbo</button></div><div class="status-line" data-status role="status"></div><div class="snake-stage"><canvas id="snake-canvas" aria-label="Freie Schlange.io Arena"></canvas><div class="snake-hud"><span>SCORE <b data-score>0</b></span><span>LÄNGE <b data-length>12</b></span><span>BOOST <b data-boost>bereit</b></span></div><div class="snake-overlay" data-snake-overlay><div class="snake-overlay-card"><h2 data-snake-title>Bereit für die Arena?</h2><p data-snake-copy>Halte die Maus oder deinen Finger in die gewünschte Richtung. Space oder Boost gedrückt halten.</p><button class="obs-btn primary" data-start>Arena betreten</button></div></div></div><div class="snake-controls"><button class="snake-boost" data-boost-button>BOOST halten</button><button class="obs-btn respawn-btn" data-respawn>Respawn</button></div><p class="snake-touch-hint">Desktop: Maus/Finger lenkt · Mobil: wischen oder die Arena gedrückt halten · Space = Boost</p></div><aside class="obs-panel"><p class="obs-kicker">arena-notiz</p><h2>Freie Bewegung</h2><p>Die Welt läuft weich und kontinuierlich. Deine Kamera folgt der Schlange, während Futter, Bots und ihre Körper unabhängig durch die Arena ziehen.</p><div class="side-list"><div class="side-item"><strong>Jage clever</strong><span>Boost kostet Länge. Schneide Bots den Weg ab, statt nur hinterherzufahren.</span></div><div class="side-item"><strong>Respawn</strong><span>Nach einer Kollision kannst du sofort mit einem neuen Run wieder einsteigen.</span></div><div class="side-item"><strong>Offline</strong><span>Die Arena läuft vollständig ohne Netzwerkverbindung.</span></div></div></aside></section>
+  </main></div>
+</body>
+</html>

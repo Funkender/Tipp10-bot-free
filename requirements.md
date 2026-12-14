@@ -1,0 +1,22 @@
+# Anforderungen
+
+- `index.html` bleibt im Repository-Root.
+- Root-HTML-Seiten bleiben direkt aufrufbar und verwenden neue relative Verknüpfungen.
+- Gemeinsame CSS-, UI-, Spiel- und Chatlogik wird aus Inline-Blöcken in `src/` ausgelagert.
+- Assets werden in `public/assets/` gebündelt.
+- Die Seite muss ohne zwingenden API-Schlüssel lokal funktionieren.
+- Hans Dampf muss auf Desktop, iPhone und Android responsiv bedienbar sein.
+- Hans Dampf soll Gespräche führen, Kontext aus der letzten Unterhaltung aufnehmen und Fakten nicht frei erfinden.
+- Faktische Antworten sollen standardmäßig über die deutschsprachige Wikipedia-Suche mit Quellenlink abgerufen werden; offline gibt es einen transparenten Fallback.
+- Schlange.io ist eine kontinuierliche Snake.io-ähnliche Arena ohne Raster: freie Lenkrichtung, Bots, Futter, Boost, Kamera-Follow und Respawn-Button.
+- Die Arcade-Übersicht zeigt Schlange.io, Cyber Runner, Tic-Tac-Toe, Vier Gewinnt, Wordle, 2048 und Hans Dampf als direkt auswählbare Karten; vorhandene SVG-Icons werden verwendet.
+- Die Arcade-Navigation und Spielsteuerung bleiben auf kleinen Smartphone-Breiten erreichbar und bedienbar.
+- 2048 wird als zusätzliches klassisches Spiel mit Tastatur- und Touch-Steuerung geliefert.
+- Tic-Tac-Toe bekommt drei KI-Stufen; Schwer nutzt vollständiges Minimax und ist nicht zufallsabhängig.
+- Vier Gewinnt bekommt drei KI-Stufen; Schwer nutzt Alpha-Beta-Suche, Gewinn-/Block-Erkennung und Brettbewertung.
+- Spielstände und Coins werden lokal im Browser gespeichert.
+- Coin-Belohnungen sind nach Schwierigkeit gestaffelt; Niederlagen, Wordle-Fehler und Spam werden mit Abzügen begrenzt.
+- Der Shop bietet hochwertige lokale Freischaltungen für Plus, Premium und Pro.
+- Wetterfragen ohne Ortsangabe fragen nach dem Ort; Ortswetter kommt über Open-Meteo, Fakten über Wikipedia mit Quellenlink.
+- Die Vorschau soll über einen deklarieren Webdev-Dev-Server laufen.
+- Das Projekt soll nach Abschluss als ZIP ohne versteckte Abhängigkeiten in ein leeres Repository kopierbar sein.

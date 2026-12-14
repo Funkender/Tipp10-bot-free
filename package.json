@@ -1,0 +1,12 @@
+{
+  "name": "hansdampf-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive Hans Dampf Arcade mit lokalen Spielen und Wikipedia-Chatbot",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

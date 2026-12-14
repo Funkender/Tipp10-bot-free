@@ -1,0 +1,1 @@
+Diese Datei dokumentiert die neue Seitenstruktur: Root-HTML, src/css für Layout, src/js/games für Spielregeln, public/assets für Icons. Die eigentlichen HTML-Dateien bleiben im Root, damit GitHub Pages und ein einfaches Kopieren in ein leeres Repository funktionieren.

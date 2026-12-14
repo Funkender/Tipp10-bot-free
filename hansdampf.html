@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hans Dampf — Wissens-Chatbot</title>
+  <link rel="icon" href="public/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/css/site.css"><link rel="stylesheet" href="src/css/arcade.css">
+  <script src="src/js/site-ui.js" defer></script><script src="src/js/chat/chatbot.js" defer></script>
+</head>
+<body class="obs-page">
+  <div class="obs-shell"><header class="shell-bar"><a class="shell-brand" href="index.html"><span class="shell-mark">H</span> Hans Dampf</a><nav class="shell-nav"><a href="index.html">Start</a><a href="games.html">Arcade</a><a href="hansdampf.html" aria-current="page">Chatbot</a><a href="shop.html">Rang-Shop</a></nav><div class="shell-actions"><span class="shell-wallet">COINS <strong id="coin-count">0</strong></span></div></header>
+  <main class="obs-main"><p class="obs-kicker">04 / knowledge station</p><h1 class="obs-title">Frag Hans <em>Dampf.</em></h1><p class="obs-lead">Ein ruhiger Gesprächspartner für Fragen, Rückfragen und verständliche Zusammenfassungen. Fakten werden mit Wikipedia-Quelle angezeigt, statt frei erfunden.</p>
+    <section class="chat-layout"><div class="obs-panel chat-card"><div class="chat-head"><div><h2>Hans Dampf</h2><p>Deutsch · Kontext der letzten Unterhaltung · Wiki-Quelle</p></div><span class="online-dot">bereit</span></div><div class="chat-log" data-chat-log aria-live="polite"></div><form class="chat-compose" data-chat-form><input data-chat-input autocomplete="off" placeholder="Zum Beispiel: Was ist Photosynthese?" aria-label="Nachricht an Hans Dampf"><button class="obs-btn primary" type="submit">Senden</button></form></div><aside class="obs-panel"><p class="obs-kicker">wissen, aber ehrlich</p><h2>Wie Hans antwortet</h2><p>Bei Begrüßungen und Rückfragen spricht er direkt. Bei Wissensfragen sucht er die passende deutschsprachige Wikipedia-Seite, formuliert die ersten Absätze verständlich um und zeigt die Quelle an.</p><div class="side-list"><div class="side-item"><strong>„Mehr dazu“</strong><span>Bezieht sich auf das letzte Thema und sucht es erneut mit Kontext.</span></div><div class="side-item"><strong>Offline-Fallback</strong><span>Ohne Internet bleibt der Gesprächsteil nutzbar und sagt offen, wenn eine Faktenquelle fehlt.</span></div><div class="side-item"><button class="obs-btn subtle" type="button" data-clear-chat>Gespräch lokal löschen</button></div></div></aside></section>
+  </main></div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hansdampf — Arcade, Coins & Tools</title>
+<link rel="stylesheet" href="src/css/site.css">
+    <link rel="icon" type="image/svg+xml" href="public/assets/brand/favicon.svg">
+    <script src="src/js/site-ui.js"></script>
+    <script src="src/js/home.js" defer></script>
+</head>
+<body class="page-home">
+
+    <nav class="navbar">
+        <div class="logo">Hansdampf</div>
+        <div class="hamburger" id="hamburger-btn" role="button" tabindex="0" aria-label="Menü öffnen">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <div class="nav-menu" id="nav-menu">
+        <a href="index.html" class="active">Tools &amp; Ränge</a>
+        <a href="games.html">Arcade</a>
+        <a href="shop.html">Rang-Shop</a>
+    </div>
+
+    <main class="home-landing">
+  <section class="home-hero" aria-labelledby="home-title">
+    <div class="home-hero-copy">
+      <p class="home-eyebrow"><span class="signal-dot"></span> HANSDAMPF <span class="eyebrow-divider">/</span> ARCADE &amp; TOOL HUB</p>
+      <h1 id="home-title">Spielen. Sammeln.<br><span>Freischalten.</span></h1>
+      <p class="home-hero-lead">Dein Weg zu Hansdampf-Tools beginnt in der Arcade: Verdiene Coins in Minigames, nutze sie für einen Rang im Shop und öffne damit die passenden Editionen.</p>
+      <div class="home-hero-actions">
+        <a class="home-action home-action-primary" href="games.html">Arcade starten <span aria-hidden="true">↗</span></a>
+        <a class="home-action home-action-secondary" href="#how-it-works">So funktioniert’s</a>
+      </div>
+      <div class="home-route"><span>MINI-GAMES</span><i></i><span>COINS</span><i></i><span>RÄNGE</span><i></i><span>TOOLS</span></div>
+    </div>
+    <div class="home-hero-visual" aria-label="Hansdampf Tool-System Grafik">
+      <div class="hero-visual-top"><span><i></i> HANSDAMPF CORE</span><span>01 / SYSTEM</span></div>
+      <img src="public/assets/brand/hero-chip.svg" alt="" aria-hidden="true">
+      <div class="hero-visual-bottom"><span>ARCADE → ACCESS</span><strong>Ein Spiel. Ein Fortschritt.</strong></div>
+      <span class="hero-visual-index">H / 01</span>
+    </div>
+  </section>
+
+  <section class="home-account-bar" aria-label="Dein Konto">
+    <div class="account-brand"><span class="account-mark">H</span><span><small>ACCOUNT STATUS</small><strong>Dein Hansdampf-Profil</strong></span></div>
+    <div class="account-value"><small>GUTHABEN</small><p><strong id="coin-count">0</strong> 🪙</p></div>
+    <div class="account-value"><small>AKTUELLER RANG</small><p><strong id="user-rank">FREE</strong></p></div>
+    <a class="account-shop-link" href="shop.html">Rang-Shop <span aria-hidden="true">↗</span></a>
+  </section>
+
+  <section class="home-section" id="how-it-works" aria-labelledby="flow-title">
+    <div class="home-section-heading">
+      <p class="home-section-kicker">THE GAME LOOP <span>01 — 03</span></p>
+      <h2 id="flow-title">Vom ersten Run zum<br><span>freigeschalteten Tool.</span></h2>
+      <p>Der Ablauf ist einfach: spielen, Coins einsetzen und die Edition öffnen, die zu deinem Rang gehört.</p>
+    </div>
+    <div class="home-flow-grid">
+      <article class="home-flow-card">
+        <div class="flow-card-top"><span>01 / PLAY</span><span class="flow-glyph" aria-hidden="true">01</span></div>
+        <h3>In der Arcade spielen</h3>
+        <p>Starte ein Minigame und verdiene Coins über deine Spielrunden.</p>
+        <a href="games.html">Alle Minigames <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="home-flow-card">
+        <div class="flow-card-top"><span>02 / UPGRADE</span><span class="flow-glyph" aria-hidden="true">02</span></div>
+        <h3>Coins in Ränge tauschen</h3>
+        <p>Im Rang-Shop kannst du dein Guthaben für Plus, Premium oder Pro einsetzen.</p>
+        <a href="shop.html">Ränge vergleichen <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="home-flow-card">
+        <div class="flow-card-top"><span>03 / UNLOCK</span><span class="flow-glyph" aria-hidden="true">03</span></div>
+        <h3>Deine Edition öffnen</h3>
+        <p>Der aktive Rang schaltet die dazugehörigen Tool-Seiten und Scripts frei.</p>
+        <a href="#tool-library">Tool-Bibliothek <span aria-hidden="true">↓</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="home-tutorial" aria-labelledby="tutorial-title">
+    <div class="tutorial-copy">
+      <p class="home-section-kicker">QUICK START <span>04 STEPS</span></p>
+      <h2 id="tutorial-title">Dein Tool läuft<br><span>in wenigen Schritten.</span></h2>
+      <p>Jede Edition hat eine eigene Tool-Seite mit dem Script zum Kopieren. Wenn das Script startet, kann es nach der Live-PIN fragen, die du dort findest.</p>
+      <div class="tutorial-console-hint"><span class="console-symbol">&gt;_</span><span><small>FIREFOX WEB-KONSOLE</small><strong>STRG + SHIFT + K</strong></span></div>
+    </div>
+    <ol class="tutorial-steps">
+      <li><span>01</span><div><strong>Edition auswählen</strong><p>Öffne die Tool-Seite, die dein Rang freigeschaltet hat.</p></div></li>
+      <li><span>02</span><div><strong>Script kopieren</strong><p>Nutze dort „Copy Script“, um den Code in die Zwischenablage zu übernehmen.</p></div></li>
+      <li><span>03</span><div><strong>In Firefox starten</strong><p>Öffne mit STRG + SHIFT + K die Web-Konsole, füge den Code ein und bestätige mit Enter.</p></div></li>
+      <li><span>04</span><div><strong>Live-PIN eingeben</strong><p>Wenn das Tool danach fragt, gib die PIN von derselben Tool-Seite ein.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="home-library" id="tool-library" aria-labelledby="library-title">
+    <div class="library-heading">
+      <div>
+        <p class="home-section-kicker">RANK-BASED ACCESS <span>TOOL LIBRARY</span></p>
+        <h2 id="library-title">Wähle deine Edition.</h2>
+        <p>Öffne die passende Tool-Seite. Gesperrte Editionen werden mit dem nötigen Rang freigeschaltet.</p>
+      </div>
+      <a class="library-shop-link" href="shop.html">Rang-Shop ansehen <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <div class="container home-tool-grid">
+      <article class="card glass-panel home-tool-card home-tool-free">
+        <div class="tool-card-head"><span class="badge badge-free">FREE ACCESS</span><span class="tool-number">EDITION / 01</span></div>
+        <h3>Hansdampf Base</h3>
+        <p>Der kostenlose Einstieg in die Hansdampf-Toolreihe. Direkt verfügbar, ohne Rangfreischaltung.</p>
+        <a href="basic.html" class="btn btn-dl">Tool öffnen <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card glass-panel home-tool-card home-tool-plus">
+        <div class="tool-card-head"><span class="badge badge-plus">PLUS RANK</span><span class="tool-number">EDITION / 02</span></div>
+        <h3>Hansdampf Lightspeed</h3>
+        <p>Freigeschaltet mit Plus, Premium oder Pro. Öffne die Tool-Seite für Script und Setup.</p>
+        <a id="dl-plus" href="plus.html" class="btn btn-dl btn-disabled" onclick="return checkDownload('plus')">Tool öffnen <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card glass-panel home-tool-card home-tool-premium">
+        <div class="tool-card-head"><span class="badge badge-premium">PREMIUM RANK</span><span class="tool-number">EDITION / 03</span></div>
+        <h3>Hansdampf Phantom</h3>
+        <p>Exklusiv für Premium und Pro. Die Tool-Seite enthält Script und Hinweise zum Start.</p>
+        <a id="dl-premium" href="premium.html" class="btn btn-dl btn-disabled" onclick="return checkDownload('premium')">Tool öffnen <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card glass-panel home-tool-card home-tool-pro">
+        <div class="tool-card-head"><span class="badge badge-pro">PRO RANK</span><span class="tool-number">EDITION / 04</span></div>
+        <h3>Hansdampf Pro</h3>
+        <p>Die Pro-Edition wird mit dem Pro-Rang freigeschaltet und ist dann über die Tool-Seite erreichbar.</p>
+        <a id="dl-pro" href="pro.html" class="btn btn-dl btn-disabled" onclick="return checkDownload('pro')">Tool öffnen <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="home-outro">
+    <div><p class="home-section-kicker">YOUR NEXT RUN STARTS HERE</p><h2>Bereit für die nächste Freischaltung?</h2><p>Spring in ein Minigame, verdiene Coins und bring dein Profil auf den nächsten Rang.</p></div>
+    <a class="home-action home-action-primary" href="games.html">Zur Arcade <span aria-hidden="true">↗</span></a>
+  </section>
+</main>
+
+</body>
+</html>
